@@ -19,10 +19,9 @@
 1. ID
 2. Name
 3. Description
-4. [Label](#labels)
-5. Status
-6. Deadline
-7. [Project_ID](#project)
+4. Status
+5. Deadline
+6. [Project_ID](#project)
 ## Comment
 1. ID
 2. Content
