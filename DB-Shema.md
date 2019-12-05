@@ -36,3 +36,8 @@
 1. ID
 2. [Task_ID](#task)
 3. [Label_ID](#label)
+## Sessions
+1. ID
+2. Device
+3. Last_active
+4. [User_ID](#user)
