@@ -1,9 +1,9 @@
 # Tables and relations
 ## User
-1. ID
-2. Username
-3. Email
-4. Password
+1. ID 
+2. Username: string(30)
+3. Email: string(40)
+4. Password: string(40) 
 ## User_info
 1. ID
 2. First name
