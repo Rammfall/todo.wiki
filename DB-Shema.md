@@ -13,10 +13,12 @@
 6. [User_ID](#user)
 ## User_sessions
 1. ID
-2. Last seen
-3. Device
-4. Location
-5. [User_ID](#user)
+2. refreshToken (varchar)
+3. Last seen (date)
+4. Device (varchar)
+5. Location (varchar)
+6. IP (varchar)
+7. [User_ID](#user)
 ## Project
 1. ID
 2. Name
